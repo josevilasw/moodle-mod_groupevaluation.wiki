@@ -1,4 +1,4 @@
-[Home](Home) / [Content](Content) / [db](db) / install.xml
+[Home](Home) / [Esquema](Esquema) / [db](db) / install.xml
 ***
 # install.xml
 
