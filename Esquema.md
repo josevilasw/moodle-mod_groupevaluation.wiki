@@ -1,6 +1,6 @@
-/[Home](Home)/Content
+/ [Home](Home) / Esquema
 ***
-# Content
+# Esquema del Módulo
 * [db/](db/)
    * [install.xml](db_install.xml)
    * [upgrade.php](db_upgrade.php)
