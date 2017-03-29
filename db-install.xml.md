@@ -1,3 +1,5 @@
-# db/install.xml
+[Home](Home) / [Content](Content) / [db](db) / install.xml
+***
+# install.xml
 
-db/install.xml is the file to write the xml describing the tables needed by the module. Tables are at least two, first named with the same name of the module, second named "log_display". They follow a strict syntax that you can learn by editing one of the several example you can find inside moodle modules. Ultimately the only thing to take care is the <<previous>> <<next>> connection between tables and fields. This is the mandatory file where you MUST write the structure of the tables your module is going to use. The table "log_display" is the tables where you are requested to list all the "actions" that you will add to the logs of your module.
+En este fichero se escribe el XML que describe las tablas utilizadas por el módulo.
