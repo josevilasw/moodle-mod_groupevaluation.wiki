@@ -4,6 +4,7 @@
 * [db/](db/)
    * [install.xml](db-install.xml)
    * [upgrade.php](db-upgrade.php)
+   * [access.php][access.php]
 * [icon.gif](icon.gif)
 * [index.php](index.php)
 * [lang/](lang/)
