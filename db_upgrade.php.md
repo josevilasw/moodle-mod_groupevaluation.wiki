@@ -1,4 +1,4 @@
-[Home](Home) / [Content](Content) / [db](db) / upgrade.php
+[Home](Home) / [Esquema](Esquema) / [db](db) / upgrade.php
 
 ***
 # upgrade.php
