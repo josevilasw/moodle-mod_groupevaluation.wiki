@@ -1,0 +1,5 @@
+/ [Home](Home) / db/upgrade.php
+***
+# db/upgrade.php
+Fichero que se utiliza para indicar los cambios en la estructra de las tablas del módulo, cuando sea necesario modificarlas.
+
