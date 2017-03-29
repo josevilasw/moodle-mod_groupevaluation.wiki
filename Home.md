@@ -1,5 +1,7 @@
-_/Home_
+/Home
+***
 # Groupevaluation wiki
+***
 ## Index
 * [db/install.xml](install.xml)
 * [db/upgrade.php](upgrade.php)
@@ -12,3 +14,7 @@ _/Home_
 * [mod_form.php](mod_form.php)
 * [version.php](version.php)
 * [view.php](view.php)
+
+***
+
+***
