@@ -1,4 +1,4 @@
-[Home](Home) / [Content](Content) / view.php
+[Home](Home) / [Esquema](Esquema) / view.php
 ***
 # view.php
 
