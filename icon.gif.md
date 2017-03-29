@@ -1,4 +1,4 @@
-[Home](Home) / [Content](Content) / icon.gif
+[Home](Home) / [Esquema](Esquema) / icon.gif
 ***
 # icon.gif
 
