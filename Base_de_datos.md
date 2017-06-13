@@ -2,4 +2,4 @@
 ***
 # Base de Datos
 ## Esquema
-![](https://cloud.githubusercontent.com/assets/18901842/24523834/b734d57e-1594-11e7-97c7-09be2760d8a1.png)
+![](https://user-images.githubusercontent.com/18901842/27107686-ad0ffbce-5099-11e7-9eb1-a1b8c67f3ac4.png)
