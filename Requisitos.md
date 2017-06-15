@@ -20,6 +20,10 @@ Se describe la enumeración de requisitos funcionales que implementará el módu
 1. Los contenidos de las encuestas podrán incluir: texto, imágenes, galerías de imágenes, y enlaces web.
 1. La herramienta incluirá las opciones de previsualización y publicación de los contenidos en el formulario de creación.
 1. Cada administrador del curso podrá ver la lista de las instancias del módulo creadas.
+1. Las encuestas de valoración tendrán un carácter anónimo, y sólo el profesor tendrá acceso a la información de autoría de las evaluaciones cruzadas.
+1. El módulo permitirá a los alumnos participantes guardar evaluaciones incompletas sin necesidad de entregarlas definitivamente. Una vez enviadas, no se podrán modificar.
+1. Los profesores sólo podrán editar la encuesta de valoración antes del comienzo del periodo de evaluación, marcado por la fecha de apertura de la actividad (configurable). Tampoco se podrá modificar la encuesta una vez haya sido respondida por algún participante.
+1. El módulo ofrecerá la posibilidad de “duplicar” la actividad de evaluación, manteniendo la información de la encuesta de valoración y los grupos participantes en la nueva instancia creada.
 
 ## Requisitos No Funcionales
 Definición de propiedades y restricciones del sistema.  
